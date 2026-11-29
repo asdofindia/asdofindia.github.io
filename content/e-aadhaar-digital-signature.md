@@ -1,6 +1,6 @@
 +++
 date = '2026-11-28T18:51:54+05:30'
-title = 'Details on the Digital Signature of E-Aadhaar'
+title = 'Details of the Digital Signature of E-Aadhaar'
 type = 'post'
 tags = ['security-theatre']
 +++
@@ -49,7 +49,7 @@ Next we have to add the downloaded certificate to this db with the right trustar
 
 With this in place, when you open an e-aadhaar in Okular, it will show "This document is digitally signed" as a popup, and when you open it you'll see "✔️ Rev. 1: Signed by DS ... The signature is cryptographically valid. Certificate is Trusted ...."
 
-But the yellow question mark will remain
+But the yellow question mark will remain.
 
 ### The question mark that needs to be questioned
 
